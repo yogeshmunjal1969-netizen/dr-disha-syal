@@ -4,6 +4,7 @@ import { useState } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { cn } from '@/lib/utils'
+import { logout } from '@/app/actions/auth'
 
 const navLinks = [
   { href: '/', label: 'Home' },
@@ -60,13 +61,13 @@ export default function Navbar({ session }: { session: { name: string; role: str
                 >
                   {session.name}
                 </Link>
-                <form action="/api/auth/logout" method="POST">
-                  <Link
-                    href="/auth/login"
+                <form action={logout}>
+                  <button
+                    type="submit"
                     className="px-4 py-2 text-sm bg-gray-100 text-gray-700 rounded-lg hover:bg-gray-200 transition-colors"
                   >
                     Logout
-                  </Link>
+                  </button>
                 </form>
               </>
             ) : (

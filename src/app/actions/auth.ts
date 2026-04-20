@@ -4,6 +4,7 @@ import { prisma } from '@/lib/prisma'
 import { createSession, deleteSession } from '@/lib/session'
 import bcrypt from 'bcryptjs'
 import { redirect } from 'next/navigation'
+import { revalidatePath } from 'next/cache'
 
 export async function signup(formData: FormData) {
   const name = formData.get('name') as string
@@ -66,5 +67,6 @@ export async function login(formData: FormData) {
 
 export async function logout() {
   await deleteSession()
+  revalidatePath('/', 'layout')
   redirect('/')
 }
