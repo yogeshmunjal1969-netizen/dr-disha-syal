@@ -83,6 +83,23 @@ export default function RegisterPage() {
               />
             </div>
 
+            <div className="flex items-start space-x-3">
+              <input
+                type="checkbox"
+                id="consent"
+                name="consent"
+                required
+                className="mt-1 w-4 h-4 accent-sky-500 flex-shrink-0"
+              />
+              <label htmlFor="consent" className="text-xs text-gray-500 leading-relaxed">
+                I agree to the{' '}
+                <Link href="/privacy-policy" className="text-sky-600 hover:underline" target="_blank">Privacy Policy</Link>
+                {' '}and{' '}
+                <Link href="/terms" className="text-sky-600 hover:underline" target="_blank">Terms &amp; Conditions</Link>.
+                I consent to the collection and processing of my personal and health data for appointment and patient portal services.
+              </label>
+            </div>
+
             <button
               type="submit"
               disabled={loading}

@@ -12,11 +12,11 @@ export default function CTASection() {
 
       <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
         <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-          Ready to Take Control of Your Digestive Health?
+          Ready for Expert GI Surgical Care?
         </h2>
         <p className="text-white/80 text-lg mb-10">
-          Book an appointment today and receive expert care from Dr. Disha Syal.
-          Your journey to better gut health starts here.
+          Book an appointment today with Dr. Disha Syal at SGL Superspeciality Hospital, Jalandhar.
+          Advanced treatments available to every patient.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -36,9 +36,9 @@ export default function CTASection() {
 
         <div className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-6">
           {[
-            { icon: '📞', text: 'Call: +91 XXXXX XXXXX', sub: 'Available 9 AM - 8 PM' },
-            { icon: '📧', text: 'info@drdishasyal.com', sub: 'Response within 24 hrs' },
-            { icon: '📍', text: 'Visit Our Clinic', sub: 'Mon-Sat: 9 AM - 8 PM' },
+            { icon: '📞', text: 'Call: +91-94657-27377', sub: 'Morning 9–10 AM | Evening 4–5 PM' },
+            { icon: '📧', text: 'drdishasyal@gmail.com', sub: 'Response within 24 hrs' },
+            { icon: '📍', text: 'Jalandhar - 144022, Punjab', sub: '146, Phase-II Urban Estate' },
           ].map((item) => (
             <div key={item.text} className="glass-card rounded-xl p-4">
               <p className="text-2xl mb-2">{item.icon}</p>

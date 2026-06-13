@@ -3,8 +3,12 @@ import { PrismaLibSql } from '@prisma/adapter-libsql'
 import path from 'path'
 
 function createPrismaClient() {
-  const dbPath = path.join(process.cwd(), 'dev.db')
-  const adapter = new PrismaLibSql({ url: `file:${dbPath}` })
+  // In Docker, DATABASE_URL is set to an absolute path (file:/data/app.db)
+  // In dev, fall back to the local dev.db file
+  const dbUrl = process.env.DATABASE_URL?.startsWith('file:/')
+    ? process.env.DATABASE_URL
+    : `file:${path.join(process.cwd(), 'dev.db')}`
+  const adapter = new PrismaLibSql({ url: dbUrl })
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   return new PrismaClient({ adapter } as any)
 }

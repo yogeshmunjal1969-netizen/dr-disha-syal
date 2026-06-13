@@ -4,24 +4,25 @@ import Footer from '@/components/layout/Footer'
 import Link from 'next/link'
 
 const qualifications = [
-  { degree: 'MBBS', institution: 'Government Medical College', year: '2008' },
-  { degree: 'MD (Medicine)', institution: 'PGI Chandigarh', year: '2012' },
-  { degree: 'DM (Gastroenterology)', institution: 'AIIMS New Delhi', year: '2015' },
-  { degree: 'Fellowship – Advanced Endoscopy', institution: 'Royal College, UK', year: '2016' },
+  { degree: 'MBBS (Gold Medalist)', institution: 'DMC & H, Ludhiana', year: '' },
+  { degree: 'MS (General Surgery)', institution: 'SGPGIMS, Lucknow', year: '' },
+  { degree: 'DNB (Surgical Gastroenterology)', institution: 'Sir Ganga Ram Hospital, Delhi', year: '' },
+  { degree: 'FIAGES', institution: 'Fellowship in GI & Endoscopic Surgery', year: '' },
+  { degree: 'FALS (Bariatric & Colorectal Surgery)', institution: 'Fellowship in Advanced Laparoscopic Surgery', year: '' },
 ]
 
 const memberships = [
-  'Indian Society of Gastroenterology (ISG)',
-  'Indian National Association for Study of the Liver (INASL)',
-  'Society of Gastrointestinal Endoscopy of India (SGEI)',
-  'Asian Pacific Association for the Study of the Liver (APASL)',
+  'Association of Surgeons of India (ASI)',
+  'Indian Association of Gastrointestinal Endo Surgeons (IAGES)',
+  'Society of Endoscopic & Laparoscopic Surgeons of India',
+  'Obesity & Metabolic Surgery Society of India (OSSI)',
 ]
 
 const expertise = [
-  'Upper & Lower GI Endoscopy', 'Colonoscopy & Polypectomy', 'ERCP & Biliary Procedures',
-  'Endoscopic Ultrasound (EUS)', 'Capsule Endoscopy', 'Fibroscan (Liver Stiffness Measurement)',
-  'Liver Biopsy', 'Portal Hypertension Management', 'IBD (Crohn\'s & UC) Management',
-  'Viral Hepatitis (B & C) Treatment', 'NASH / Fatty Liver', 'GI Cancer Screening',
+  'Laparoscopic Surgery', 'Gallbladder Surgery', 'Hernia Repair',
+  'Diagnostic & Therapeutic Endoscopy', 'Colonoscopy', 'Bariatric Weight Loss Surgery',
+  'Liver Surgery', 'Pancreatic Surgery', 'Biliary Tract Surgery',
+  'GI Cancer Surgery', 'Colorectal Surgery', 'Esophageal & Intestinal Surgery',
 ]
 
 export default async function AboutPage() {
@@ -36,7 +37,7 @@ export default async function AboutPage() {
           <div className="max-w-5xl mx-auto text-center text-white">
             <h1 className="text-4xl sm:text-5xl font-bold mb-4">About Dr. Disha Syal</h1>
             <p className="text-white/80 text-lg max-w-2xl mx-auto">
-              Senior Consultant Gastroenterologist & Hepatologist with over a decade of clinical expertise
+              Senior Consultant & Head, Department of Gastrointestinal Surgery, SGL Superspeciality Hospital, Jalandhar
             </p>
           </div>
         </section>
@@ -54,8 +55,8 @@ export default async function AboutPage() {
                     </svg>
                   </div>
                   <h2 className="text-xl font-bold text-gray-900">Dr. Disha Syal</h2>
-                  <p className="text-sky-600 text-sm mt-1">MBBS, MD, DM (Gastroenterology)</p>
-                  <p className="text-gray-500 text-sm mt-1">Senior Consultant</p>
+                  <p className="text-sky-600 text-sm mt-1">MBBS (Gold Medalist), MS, DNB, FIAGES, FALS</p>
+                  <p className="text-gray-500 text-sm mt-1">Senior Consultant & Head — GI Surgery</p>
 
                   <div className="mt-5 flex justify-center">
                     {[1,2,3,4,5].map(s => (
@@ -78,15 +79,15 @@ export default async function AboutPage() {
                   <div className="mt-5 text-left space-y-2 text-sm">
                     <div className="flex items-center justify-between py-2 border-t border-gray-100">
                       <span className="text-gray-500">Experience</span>
-                      <span className="font-semibold text-gray-900">10+ Years</span>
+                      <span className="font-semibold text-gray-900">15+ Years</span>
                     </div>
                     <div className="flex items-center justify-between py-2 border-t border-gray-100">
                       <span className="text-gray-500">Patients</span>
                       <span className="font-semibold text-gray-900">5000+</span>
                     </div>
                     <div className="flex items-center justify-between py-2 border-t border-gray-100">
-                      <span className="text-gray-500">Procedures</span>
-                      <span className="font-semibold text-gray-900">3000+</span>
+                      <span className="text-gray-500">GI Surgeries</span>
+                      <span className="font-semibold text-gray-900">3500+</span>
                     </div>
                   </div>
                 </div>
@@ -98,18 +99,21 @@ export default async function AboutPage() {
                   <h3 className="text-xl font-bold text-gray-900 mb-3">About</h3>
                   <div className="prose prose-gray text-gray-600 space-y-3">
                     <p>
-                      Dr. Disha Syal is a distinguished Gastroenterologist and Hepatologist with extensive training
-                      from premier medical institutions in India and abroad. She completed her DM in Gastroenterology
-                      from AIIMS New Delhi, followed by an advanced endoscopy fellowship from the Royal College, UK.
+                      Dr. Disha Syal is a distinguished Gastrointestinal Surgeon with extensive training from
+                      premier medical institutions. She completed her MBBS as a Gold Medalist from DMC & H, Ludhiana,
+                      followed by MS in General Surgery and a DNB in Surgical Gastroenterology from the prestigious
+                      Sir Ganga Ram Hospital, Delhi.
                     </p>
                     <p>
-                      With over 10 years of dedicated clinical experience, Dr. Syal specializes in the diagnosis and
-                      management of complex gastrointestinal and liver diseases. She is renowned for her expertise
-                      in advanced endoscopic procedures and her compassionate patient-centered approach.
+                      With over 15 years of dedicated clinical experience, Dr. Syal currently serves as Senior
+                      Consultant & Head of the Department of Gastrointestinal Surgery at SGL Superspeciality Hospital,
+                      Jalandhar. She previously served as Assistant Professor at PIMS, Consultant at Apollo Hospital
+                      Ludhiana, and Senior Resident at SGPGIMS Lucknow.
                     </p>
                     <p>
-                      Dr. Syal is committed to staying at the forefront of medical science, regularly participating
-                      in national and international conferences and contributing to peer-reviewed research publications.
+                      Dr. Syal specializes in treating complex diseases of the pancreas, biliary tract,
+                      gastrointestinal tract, liver, and spleen. Her mission is to make advanced surgical treatments
+                      accessible to every patient regardless of financial constraints.
                     </p>
                   </div>
                 </div>
@@ -121,12 +125,11 @@ export default async function AboutPage() {
                     {qualifications.map((q) => (
                       <div key={q.degree} className="flex items-start space-x-4 p-4 bg-gradient-to-r from-sky-50 to-emerald-50 rounded-xl border border-sky-100">
                         <div className="w-10 h-10 bg-sky-500 rounded-full flex items-center justify-center text-white text-sm font-bold flex-shrink-0">
-                          {q.year.slice(-2)}
+                          🎓
                         </div>
                         <div>
                           <p className="font-semibold text-gray-900">{q.degree}</p>
                           <p className="text-gray-600 text-sm">{q.institution}</p>
-                          <p className="text-gray-400 text-xs">{q.year}</p>
                         </div>
                       </div>
                     ))}

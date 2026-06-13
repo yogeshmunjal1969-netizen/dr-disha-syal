@@ -1,0 +1,14 @@
+node_modules
+.next
+.env
+*.log
+.git
+.gitignore
+desktop.ini
+.DS_Store
+README.md
+CHANGES.md
+prisma/*.db
+prisma/*.db-shm
+prisma/*.db-wal
+dev.db

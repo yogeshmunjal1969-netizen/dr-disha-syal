@@ -47,6 +47,9 @@ export default async function PatientLayout({ children }: { children: React.Reac
         </nav>
 
         <div className="p-4 border-t border-gray-100">
+          <Link href="/" className="flex items-center space-x-2 px-3 py-2 text-gray-500 hover:text-sky-600 text-sm mb-1">
+            <span>🌐</span><span>View Website</span>
+          </Link>
           <form action={logout}>
             <button type="submit" className="w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl text-red-500 hover:bg-red-50 transition-colors text-sm">
               <span>🚪</span>

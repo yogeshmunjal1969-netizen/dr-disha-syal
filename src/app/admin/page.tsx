@@ -9,6 +9,8 @@ export default async function AdminDashboard() {
     confirmedAppointments,
     totalReports,
     unreadMessages,
+    totalPosts,
+    totalVideos,
   ] = await Promise.all([
     prisma.patient.count(),
     prisma.appointment.count(),
@@ -16,6 +18,8 @@ export default async function AdminDashboard() {
     prisma.appointment.count({ where: { status: 'confirmed' } }),
     prisma.report.count(),
     prisma.contactMessage.count({ where: { read: false } }),
+    prisma.post.count({ where: { published: true } }),
+    prisma.video.count(),
   ])
 
   const recentAppointments = await prisma.appointment.findMany({
@@ -46,6 +50,8 @@ export default async function AdminDashboard() {
           { label: 'Confirmed Appointments', value: confirmedAppointments, icon: '✅', color: 'from-green-500 to-emerald-500' },
           { label: 'Total Reports', value: totalReports, icon: '📋', color: 'from-purple-500 to-pink-500' },
           { label: 'Unread Messages', value: unreadMessages, icon: '💬', color: 'from-rose-500 to-red-500' },
+          { label: 'Published Posts', value: totalPosts, icon: '📝', color: 'from-indigo-500 to-sky-500' },
+          { label: 'Videos', value: totalVideos, icon: '🎬', color: 'from-fuchsia-500 to-pink-500' },
         ].map(({ label, value, icon, color }) => (
           <div key={label} className={`bg-gradient-to-br ${color} rounded-2xl p-5 text-white`}>
             <div className="text-2xl mb-2">{icon}</div>
@@ -62,6 +68,8 @@ export default async function AdminDashboard() {
           { href: '/admin/patients', label: 'View Patients', icon: '👥' },
           { href: '/admin/reports', label: 'View Reports', icon: '📋' },
           { href: '/admin/messages', label: 'Read Messages', icon: '💬' },
+          { href: '/admin/posts', label: 'Manage Posts', icon: '📝' },
+          { href: '/admin/videos', label: 'Manage Videos', icon: '🎬' },
         ].map(({ href, label, icon }) => (
           <Link key={href} href={href} className="bg-white border border-gray-100 rounded-xl p-4 hover:shadow-md transition-shadow text-center card-hover">
             <div className="text-2xl mb-2">{icon}</div>

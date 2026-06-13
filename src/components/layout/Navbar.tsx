@@ -10,6 +10,9 @@ const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/about', label: 'About' },
   { href: '/services', label: 'Services' },
+  { href: '/health-tips', label: 'Health Tips' },
+  { href: '/videos', label: 'Videos' },
+  { href: '/press', label: 'Press' },
   { href: '/book-appointment', label: 'Book Appointment' },
   { href: '/contact', label: 'Contact' },
 ]
@@ -29,7 +32,7 @@ export default function Navbar({ session }: { session: { name: string; role: str
             </div>
             <div>
               <p className="font-bold text-gray-900 text-sm leading-tight">Dr. Disha Syal</p>
-              <p className="text-xs text-sky-600">Gastroenterologist</p>
+              <p className="text-xs text-sky-600">GI &amp; Laparoscopic Surgeon</p>
             </div>
           </Link>
 

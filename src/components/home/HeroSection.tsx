@@ -28,15 +28,15 @@ export default function HeroSection() {
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
-              Expert Care for{' '}
-              <span className="text-emerald-400">Digestive</span>{' '}
-              & Liver Health
+              Expert{' '}
+              <span className="text-emerald-400">GI Surgery</span>{' '}
+              & Laparoscopic Care
             </h1>
 
             <p className="text-lg text-white/80 leading-relaxed mb-8">
-              Dr. Disha Syal — MBBS, MD, DM (Gastroenterology & Hepatology) —
-              providing compassionate, evidence-based care for all gastrointestinal
-              and liver conditions. Your health is our priority.
+              Dr. Disha Syal — MBBS (Gold Medalist), MS, DNB (Surgical Gastroenterology), FIAGES, FALS —
+              Senior Consultant & Head, Department of Gastrointestinal Surgery,
+              SGL Superspeciality Hospital, Jalandhar.
             </p>
 
             <div className="flex flex-wrap gap-4 mb-12">
@@ -57,9 +57,9 @@ export default function HeroSection() {
             {/* Stats */}
             <div className="grid grid-cols-3 gap-6">
               {[
-                { number: '10+', label: 'Years Experience' },
+                { number: '15+', label: 'Years Experience' },
                 { number: '5000+', label: 'Patients Treated' },
-                { number: '98%', label: 'Patient Satisfaction' },
+                { number: '3500+', label: 'GI Surgeries' },
               ].map(({ number, label }) => (
                 <div key={label} className="text-center">
                   <p className="text-3xl font-bold text-emerald-400">{number}</p>
@@ -74,16 +74,19 @@ export default function HeroSection() {
             <div className="relative">
               {/* Main card */}
               <div className="glass-card rounded-3xl p-8 max-w-sm">
-                <div className="w-48 h-48 mx-auto rounded-2xl bg-gradient-to-br from-sky-400/30 to-emerald-400/30 border border-white/30 flex items-center justify-center mb-6">
-                  <svg className="w-24 h-24 text-white/50" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
-                  </svg>
+                <div className="w-48 h-48 mx-auto rounded-2xl overflow-hidden mb-6">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src="/drdisha.jpg"
+                    alt="Dr. Disha Syal"
+                    className="w-full h-full object-cover"
+                  />
                 </div>
 
                 <div className="text-center text-white">
                   <h3 className="text-xl font-bold">Dr. Disha Syal</h3>
-                  <p className="text-emerald-300 text-sm mt-1">MBBS, MD, DM</p>
-                  <p className="text-white/70 text-sm">Gastroenterology & Hepatology</p>
+                  <p className="text-emerald-300 text-sm mt-1">MBBS, MS, DNB (Surgical Gastro)</p>
+                  <p className="text-white/70 text-sm">GI & Laparoscopic Surgeon</p>
 
                   <div className="mt-4 flex justify-center">
                     {[1, 2, 3, 4, 5].map((star) => (

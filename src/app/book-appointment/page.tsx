@@ -152,6 +152,26 @@ export default function BookAppointmentPage() {
               <p className="mt-1 text-sky-600">Your appointment will be confirmed via phone/email within 2-4 hours. Please carry your previous medical reports if available.</p>
             </div>
 
+            <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 text-xs text-amber-800">
+              <p className="font-semibold mb-1">⚠️ Medical Disclaimer</p>
+              <p>Submitting this form does not create a doctor–patient relationship and does not constitute medical advice. For medical emergencies, call <strong>112</strong> immediately.</p>
+            </div>
+
+            <div className="flex items-start space-x-3">
+              <input
+                type="checkbox"
+                id="appt-consent"
+                required
+                className="mt-1 w-4 h-4 accent-sky-500 flex-shrink-0"
+              />
+              <label htmlFor="appt-consent" className="text-xs text-gray-500 leading-relaxed">
+                I confirm that the information provided is accurate. I consent to the clinic collecting and using my personal and health data for appointment purposes in accordance with the{' '}
+                <Link href="/privacy-policy" className="text-sky-600 hover:underline" target="_blank">Privacy Policy</Link>
+                {' '}and{' '}
+                <Link href="/terms" className="text-sky-600 hover:underline" target="_blank">Terms &amp; Conditions</Link>.
+              </label>
+            </div>
+
             <button
               type="submit"
               disabled={loading}

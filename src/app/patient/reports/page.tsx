@@ -48,7 +48,23 @@ export default function PatientReportsPage() {
   }
 
   useEffect(() => {
-    fetchReports()
+    let active = true
+    ;(async () => {
+      try {
+        const res = await fetch('/api/reports')
+        if (res.ok) {
+          const data = await res.json()
+          if (active) setReports(data.reports || [])
+        }
+      } catch {
+        console.error('Failed to fetch reports')
+      } finally {
+        if (active) setLoading(false)
+      }
+    })()
+    return () => {
+      active = false
+    }
   }, [])
 
   async function handleUpload(e: React.FormEvent<HTMLFormElement>) {

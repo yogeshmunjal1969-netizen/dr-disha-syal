@@ -34,6 +34,8 @@ export default async function AdminLayout({ children }: { children: React.ReactN
             { href: '/admin/patients', label: 'Patients', icon: '👥' },
             { href: '/admin/reports', label: 'Reports', icon: '📋' },
             { href: '/admin/messages', label: 'Messages', icon: '💬' },
+            { href: '/admin/posts', label: 'Posts', icon: '📝' },
+            { href: '/admin/videos', label: 'Videos', icon: '🎬' },
           ].map(({ href, label, icon }) => (
             <Link
               key={href}

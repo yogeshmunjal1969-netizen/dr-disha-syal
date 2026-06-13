@@ -6,7 +6,7 @@ const features = [
       </svg>
     ),
     title: 'Board Certified Specialist',
-    desc: 'DM in Gastroenterology from premier medical institute with 10+ years of clinical excellence.',
+    desc: 'DNB in Surgical Gastroenterology from Sir Ganga Ram Hospital Delhi with 15+ years of clinical excellence.',
   },
   {
     icon: (
@@ -15,7 +15,7 @@ const features = [
       </svg>
     ),
     title: 'Advanced Technology',
-    desc: 'State-of-the-art endoscopy suite with HD imaging, EUS, and latest therapeutic devices.',
+    desc: 'Modern operation theaters with C-Arms, Harmonic Scalpels, Lithotripsy, Endoscopes, and pediatric ventilators.',
   },
   {
     icon: (
@@ -62,22 +62,22 @@ export default function WhyChooseUs() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
           {/* Left: Text */}
           <div>
-            <span className="text-sky-600 font-semibold text-sm uppercase tracking-wider">Why Choose Us</span>
+            <span className="block text-sky-600 font-semibold text-sm uppercase tracking-wider">Why Choose Us</span>
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mt-2 mb-6">
-              Trusted by Thousands of Patients Across India
+              Trusted by Thousands of Patients Across Punjab & Beyond
             </h2>
             <p className="text-gray-500 leading-relaxed mb-8">
-              We combine medical expertise with compassionate care to deliver the best
-              outcomes for our patients. Our modern facility and dedicated team ensure
-              you receive world-class gastroenterological care.
+              We combine surgical expertise with compassionate care to deliver the best
+              outcomes. Our mission is to make advanced treatments available to every patient
+              regardless of financial constraints, at SGL Superspeciality Hospital, Jalandhar.
             </p>
 
             <div className="grid grid-cols-2 gap-4">
               {[
-                { number: '10+', label: 'Years of Experience' },
+                { number: '15+', label: 'Years of Experience' },
                 { number: '5000+', label: 'Happy Patients' },
-                { number: '50+', label: 'Procedures Mastered' },
-                { number: '98%', label: 'Success Rate' },
+                { number: '3500+', label: 'GI Surgeries' },
+                { number: '1000+', label: 'Cancer Surgeries' },
               ].map(({ number, label }) => (
                 <div key={label} className="bg-white rounded-xl p-4 shadow-sm border border-gray-100">
                   <p className="text-2xl font-bold stat-number">{number}</p>

@@ -2,13 +2,24 @@ import { NextRequest, NextResponse } from 'next/server'
 import { decrypt } from '@/lib/session'
 import { cookies } from 'next/headers'
 
-const publicRoutes = ['/', '/about', '/services', '/contact', '/book-appointment', '/auth/login', '/auth/register']
+const publicRoutes = ['/', '/about', '/services', '/contact', '/book-appointment', '/auth/login', '/auth/register', '/privacy-policy', '/terms']
+
+// Public content sections, including their dynamic sub-paths (e.g. /health-tips/[slug])
+const publicPrefixes = ['/health-tips', '/press', '/videos']
 
 export async function proxy(req: NextRequest) {
   const path = req.nextUrl.pathname
 
+  const isPublicPrefix = publicPrefixes.some((p) => path === p || path.startsWith(`${p}/`))
+
   // Allow public routes and API routes
-  if (publicRoutes.includes(path) || path.startsWith('/api/') || path.startsWith('/_next') || path.startsWith('/uploads')) {
+  if (
+    publicRoutes.includes(path) ||
+    isPublicPrefix ||
+    path.startsWith('/api/') ||
+    path.startsWith('/_next') ||
+    path.startsWith('/uploads')
+  ) {
     return NextResponse.next()
   }
 

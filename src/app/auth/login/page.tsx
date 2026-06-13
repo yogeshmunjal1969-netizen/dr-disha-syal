@@ -82,9 +82,7 @@ export default function LoginPage() {
             </p>
           </div>
 
-          <div className="mt-4 p-3 bg-sky-50 rounded-lg text-center">
-            <p className="text-xs text-sky-700">Admin login: admin@drdishasyal.com</p>
-          </div>
+
         </div>
       </div>
     </div>

@@ -38,7 +38,7 @@ export default function TestimonialsSection() {
     <section className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-14">
-          <span className="text-sky-600 font-semibold text-sm uppercase tracking-wider">Patient Stories</span>
+          <span className="block text-sky-600 font-semibold text-sm uppercase tracking-wider">Patient Stories</span>
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mt-2 mb-4 section-title">
             What Our Patients Say
           </h2>

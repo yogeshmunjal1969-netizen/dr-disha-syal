@@ -26,10 +26,10 @@ export default async function ContactPage() {
                 <h2 className="text-2xl font-bold text-gray-900 mb-6">Get In Touch</h2>
                 <div className="space-y-5">
                   {[
-                    { icon: '📍', title: 'Clinic Address', details: ['Clinic Name, Building Number', 'Street, Area, City', 'State - PIN Code'], color: 'bg-sky-50' },
-                    { icon: '📞', title: 'Phone Numbers', details: ['Clinic: +91 XXXXX XXXXX', 'Emergency: +91 XXXXX XXXXX'], color: 'bg-emerald-50' },
-                    { icon: '📧', title: 'Email', details: ['info@drdishasyal.com', 'appointments@drdishasyal.com'], color: 'bg-purple-50' },
-                    { icon: '🕐', title: 'OPD Timings', details: ['Monday – Saturday', 'Morning: 9:00 AM – 1:00 PM', 'Evening: 5:00 PM – 8:00 PM'], color: 'bg-amber-50' },
+                    { icon: '📍', title: 'Clinic Address', details: ['146, Phase-II Urban Estate', 'Jalandhar - 144022', 'Punjab, India'], color: 'bg-sky-50' },
+                    { icon: '📞', title: 'Phone', details: ['+91-94657-27377'], color: 'bg-emerald-50' },
+                    { icon: '📧', title: 'Email', details: ['drdishasyal@gmail.com'], color: 'bg-purple-50' },
+                    { icon: '🕐', title: 'OPD Timings', details: ['Monday – Saturday', 'Morning: 9:00 AM – 10:00 AM', 'Evening: 4:00 PM – 5:00 PM'], color: 'bg-amber-50' },
                   ].map((item) => (
                     <div key={item.title} className={`${item.color} rounded-xl p-4 flex items-start space-x-4`}>
                       <span className="text-2xl flex-shrink-0">{item.icon}</span>
@@ -41,11 +41,15 @@ export default async function ContactPage() {
                   ))}
                 </div>
 
-                <div className="mt-6 rounded-2xl overflow-hidden border border-gray-200 bg-gray-100 h-48 flex items-center justify-center">
-                  <div className="text-center text-gray-400">
-                    <p className="text-4xl mb-2">🗺️</p>
-                    <p className="text-sm">Google Maps — add clinic coordinates</p>
-                  </div>
+                <div className="mt-6 rounded-2xl overflow-hidden border border-gray-200 h-64">
+                  <iframe
+                    title="Clinic location map"
+                    src="https://www.google.com/maps?q=146%2C%20Phase-II%20Urban%20Estate%2C%20Jalandhar%2C%20Punjab%20144022&output=embed"
+                    className="w-full h-full"
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    allowFullScreen
+                  />
                 </div>
               </div>
 
